@@ -4,7 +4,7 @@ const User = require('../models/User');
 const generateToken = (id, role) => {
   return jwt.sign(
     { id, role },
-    process.env.JWT_SECRET || 'learnhub_batch3_jwt_secret_key_2026',
+    process.env.JWT_SECRET,
     { expiresIn: '7d' }
   );
 };

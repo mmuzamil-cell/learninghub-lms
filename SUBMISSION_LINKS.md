@@ -14,17 +14,9 @@
 
 ---
 
-## Demo Login Credentials
+## Demo Accounts
 
-The application features instant **1-Click Demo Login** buttons on the Login page for all three roles:
-
-| Role | Name | Email | Password | Access Rights |
-| :--- | :--- | :--- | :--- | :--- |
-| **Admin** | Muhammad Muzamil Ali | `admin@learnhub.com` | `password123` | Full admin dashboard, analytics, users & courses management |
-| **Instructor** | Usman Tariq | `usman@learnhub.com` | `password123` | Create, update, delete courses and add lessons |
-| **Instructor** | Ayesha Siddiqui | `ayesha@learnhub.com` | `password123` | Course creation & curriculum management |
-| **Student** | Bilal Ahmed | `bilal@learnhub.com` | `password123` | Browse catalog, course enrollment, track learning progress |
-| **Student** | Fatima Noor | `fatima@learnhub.com` | `password123` | Student learning dashboard |
+Demo accounts available on request.
 
 ---
 

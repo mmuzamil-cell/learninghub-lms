@@ -98,12 +98,12 @@ LearnHub/
 
 ### 1. Configure Backend Environment
 
-A default `.env` file is already included in `backend/.env` for local development:
+Copy `backend/.env.example` to `backend/.env` and fill in your own values for local development:
 
 ```env
 PORT=5000
 MONGO_URI=mongodb://127.0.0.1:27017/learnhub
-JWT_SECRET=learnhub_batch3_jwt_secret_key_2026
+JWT_SECRET=your_jwt_secret_here
 NODE_ENV=development
 ```
 
@@ -135,15 +135,10 @@ npm start
 
 - The React application will open in your browser at `http://localhost:3000`.
 
-## Demo Credentials
+## Demo Accounts
 
-| Role | Name | Email | Password |
-| :--- | :--- | :--- | :--- |
-| **Admin** | **Muhammad Muzamil Ali** | `admin@learnhub.com` | `password123` |
-| **Instructor** | Usman Tariq | `usman@learnhub.com` | `password123` |
-| **Instructor** | Ayesha Siddiqui | `ayesha@learnhub.com` | `password123` |
-| **Student** | Bilal Ahmed | `bilal@learnhub.com` | `password123` |
-| **Student** | Fatima Noor | `fatima@learnhub.com` | `password123` |
+Demo accounts available on request.
+
 
 ## REST API Endpoints Summary
 
